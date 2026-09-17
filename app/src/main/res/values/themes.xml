@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Minimal platform theme. The real look comes from Compose MaterialTheme
+      (black & gold); this only governs the window before Compose draws. Black
+      window background avoids a white flash on launch.
+    -->
+    <style name="Theme.Amby" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/app_bg</item>
+    </style>
+</resources>

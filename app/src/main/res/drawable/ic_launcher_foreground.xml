@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Thin, smaller gold waveform with generous padding in the safe zone. -->
+    <path android:strokeColor="#C2A878" android:strokeWidth="2.6" android:strokeLineCap="round" android:pathData="M42,49 L42,59" />
+    <path android:strokeColor="#C2A878" android:strokeWidth="2.6" android:strokeLineCap="round" android:pathData="M48,42 L48,66" />
+    <path android:strokeColor="#C2A878" android:strokeWidth="2.6" android:strokeLineCap="round" android:pathData="M54,36 L54,72" />
+    <path android:strokeColor="#C2A878" android:strokeWidth="2.6" android:strokeLineCap="round" android:pathData="M60,45 L60,63" />
+    <path android:strokeColor="#C2A878" android:strokeWidth="2.6" android:strokeLineCap="round" android:pathData="M66,50 L66,58" />
+</vector>

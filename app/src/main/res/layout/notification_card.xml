@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Amby's playback card. Same shape/function as Babel's timer card: art, title,
+     a status line, and Play/Pause + Stop icon buttons that are always visible. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/nc_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="16dp"
+    android:paddingEnd="8dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp">
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/nc_title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:textColor="#FFF3EEE3" />
+
+        <TextView
+            android:id="@+id/nc_sub"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textSize="13sp"
+            android:textColor="#FFC2A878" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/nc_toggle"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="4dp"
+        android:padding="9dp"
+        android:src="@drawable/ic_pause"
+        android:contentDescription="Play/Pause" />
+
+    <ImageView
+        android:id="@+id/nc_stop"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="2dp"
+        android:padding="9dp"
+        android:src="@drawable/ic_stop"
+        android:contentDescription="Stop" />
+</LinearLayout>
