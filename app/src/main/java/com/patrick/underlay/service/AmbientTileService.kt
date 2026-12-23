@@ -16,7 +16,7 @@ import kotlinx.coroutines.launch
  * The Quick Settings tile. Tapping it toggles the last-used mix. This is the
  * primary way to control the app, since it intentionally stays out of the media
  * panel. The FGS is started from the tap (a user interaction), which is the
- * exemption the whole design leans on — verify on-device (see README).
+ * exemption the whole design leans on.
  */
 class AmbientTileService : TileService() {
 
