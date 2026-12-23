@@ -2,7 +2,6 @@
 <resources>
     <!-- Launcher icon: gold waveform on a black tile. -->
     <color name="ic_launcher_background">#000000</color>
-    <color name="gold">#C2A878</color>
     <!-- Window background before Compose paints, to avoid a white launch flash. -->
     <color name="app_bg">#000000</color>
 </resources>

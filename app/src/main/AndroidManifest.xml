@@ -5,8 +5,7 @@
     <!--
       DELIBERATELY NO NETWORK PERMISSIONS.
       There is no INTERNET or ACCESS_NETWORK_STATE permission here and there
-      must never be one. Acceptance test #7 depends on this. The app is fully
-      offline.
+      must never be one. The app is fully offline.
     -->
 
     <!-- Run audio playback as a foreground service so the OS won't kill it. -->
